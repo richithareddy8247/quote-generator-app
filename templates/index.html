@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Quote Generator with History</h1>
+
+    <a href="/get_quote">
+        <button>Get Random Quote</button>
+    </a>
+
+    <h2>Quote History</h2>
+
+    {% for quote in quotes %}
+        <div class="card">
+            <p>{{ quote[1] }}</p>
+        </div>
+    {% endfor %}
+
+</div>
+
+</body>
+</html>
